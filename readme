@@ -1,0 +1,27 @@
+# Deezer Premium Explorer
+
+Mini-application web pour rechercher des musiques via l'API Deezer avec interface premium.
+
+## Fonctionnalités
+
+- Recherche par artiste ou titre
+- Affichage en cartes avec hover et animations
+- Lecture audio améliorée
+- Scroll infini
+- Mode clair / sombre automatique et toggle
+- Responsive et moderne
+
+## Technologies
+
+- HTML, CSS, JavaScript
+- Deezer API (JSONP)
+- localStorage
+
+## Déploiement
+
+GitHub Pages
+
+## Auteur
+
+Mamadou Demba Gadio
+Développeur Frontend
